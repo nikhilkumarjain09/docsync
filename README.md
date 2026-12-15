@@ -2,7 +2,7 @@
 
 DocSync is a local-first collaborative document editor designed to operate seamlessly under intermittent network conditions. By using CRDT state vectors for eventual consistency and storing client edits in local IndexedDB outbox queues, DocSync ensures zero-conflict merging and data persistence even through complete page reloads and network drops.
 
-- **Live Demo**: [docsync-prod.vercel.app](https://docsync-prod.vercel.app)
+- **Live Demo**: [docsync-web.vercel.app](https://docsync-web.vercel.app)
 - **Video Walkthrough**: [Loom Walkthrough Demonstration](https://www.loom.com/share/docsync-walkthrough-placeholder)
 
 ---
